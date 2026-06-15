@@ -38,8 +38,8 @@ flag{your_solution_here}
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/your-repository.git
-cd your-repository
+https://github.com/akash-a124/CTF-CHALLENGES/
+cd CTF-CHALLENGES
 ```
 
 Open the individual challenge folders and begin solving.
